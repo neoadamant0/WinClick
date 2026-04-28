@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.rsuser
+*.cache
+*.log
+TestResults/
+artifacts/
+Assets/app.ico
+Assets/icon.png
